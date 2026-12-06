@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Optika Learning</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head><body>
+<div id="app">
+<section id="loginScreen" class="login-wrap">
+ <div class="login-art"><div class="orb orb1"></div><div class="orb orb2"></div><div class="glass-art">◉</div><span class="float f1">✦</span><span class="float f2">✧</span><div class="art-copy"><span class="eyebrow">LEARN • EXPLORE • DISCOVER</span><h1>OPTIKA<br><em>LEARNING</em></h1><p>Jelajahi dunia cahaya melalui pengalaman belajar yang seru dan interaktif.</p></div></div>
+ <div class="login-panel"><div class="brand"><div class="brand-icon">✧</div><div><b>OPTIKA LEARNING</b><small>Physics interactive classroom</small></div></div><h2>Selamat datang!</h2><p class="muted">Masuk untuk memulai petualangan belajar optika.</p>
+ <div class="role-switch"><button class="role active" data-role="student">Saya Siswa</button><button class="role" data-role="teacher">Saya Guru</button></div>
+ <form id="loginForm"><label id="nameLabel">Nama lengkap</label><input id="userName" placeholder="Masukkan nama lengkap" required><div id="teacherPinWrap" class="hidden"><label>PIN Guru</label><input id="teacherPin" type="password" placeholder="Masukkan PIN guru"></div><button class="btn primary wide" type="submit">Masuk ke kelas <span>→</span></button></form>
+ <div class="login-hint" id="loginHint">Mode siswa · Masukkan nama untuk melanjutkan.</div><div class="login-foot">Dibuat untuk pembelajaran Fisika SMA <span>✦</span></div></div>
+</section>
+<section id="mainScreen" class="hidden">
+ <aside class="sidebar"><div class="brand side-brand"><div class="brand-icon">✧</div><div><b>OPTIKA</b><small>LEARNING SPACE</small></div></div><div class="side-label">MENU UTAMA</div><nav id="navMenu"></nav><div class="side-bottom"><div class="mini-note"><span>💡</span><b>Belajar itu seru!</b><small>Terus eksplorasi dunia cahaya.</small></div><button id="logoutBtn" class="logout">↪ Keluar</button></div></aside>
+ <main class="main-area"><header class="topbar"><div><div class="crumb">OPTIKA LEARNING <span>/</span> <b id="pageCrumb">Beranda</b></div><h2 id="pageTitle">Ruang Belajar Optika</h2></div><div class="top-user"><div class="top-avatar" id="topAvatar">S</div><div><b id="topName">Siswa</b><small id="topRole">Peserta didik</small></div></div></header><div id="pageContent" class="page-content"></div></main>
+</section>
+</div>
+<div id="modalRoot"></div><script src="script.js"></script></body></html>
